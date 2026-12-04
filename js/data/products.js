@@ -32,7 +32,7 @@ export const PRODUCTS = [
     vessel: '10 oz Matte Obsidian Glass (8.5 oz Fill) with Matte Black Lid',
     wax: 'Apricot, Coconut & American Soy Crème Wax + ZeoCarb-98™ Vapor Complex',
     wick: 'LX 18 Braided Cotton Wick',
-    description: 'Inspired by top-shelf snipes and championship prestige. A radiant, hypnotic master formulation opening with crushed crimson saffron threads and bitter almond, unfolding into airy Egyptian jasmine grandiflorum and Virginia white cedar, and anchored by crystalline ambergris, fir balsam resin, and warm amberwood.',
+    description: 'Inspired by top-shelf snipes and championship prestige. A radiant, hypnotic master formulation opening with crushed crimson saffron threads and bitter almond, unfolding into airy Egyptian jasmine grandiflorum and Virginia white cedar, and anchored by crystalline ambergris, fir balsam resin, and warm amberwood. Infused with our ZeoCarb-98™ odor-killing formula to neutralize lingering room, pet, and smoke odors on contact.',
     notes: {
       top: ['Crimson Saffron Threads', 'Bitter Almond', 'Calabrian Bergamot'],
       middle: ['Egyptian Jasmine Grandiflorum', 'Virginia White Cedar', 'Sheer Magnolia'],
@@ -60,7 +60,7 @@ export const PRODUCTS = [
     vessel: '10 oz Matte Obsidian Glass (8.5 oz Fill) with Matte Black Lid',
     wax: 'Apricot, Coconut & American Soy Crème Wax + ZeoCarb-98™ Vapor Complex',
     wick: 'LX 18 Braided Cotton Wick',
-    description: 'That sacred stillness when you step onto fresh sheet ice at 6:00 AM. Bright Italian bergamot and crisp grapefruit zest cut into sacred Japanese hinoki wood and frosted eucalyptus leaf, grounded by smoky earthy vetiver, warm amber, and sunlit orange blossom.',
+    description: 'That sacred stillness when you step onto fresh sheet ice at 6:00 AM. Bright Italian bergamot and crisp grapefruit zest cut into sacred Japanese hinoki wood and frosted eucalyptus leaf, grounded by smoky earthy vetiver, warm amber, and sunlit orange blossom. Infused with our ZeoCarb-98™ odor-killing formula to eliminate stale air and heavy household odors instead of masking them.',
     notes: {
       top: ['Italian Bergamot', 'Grapefruit Zest', 'Frosted Eucalyptus'],
       middle: ['Japanese Hinoki Wood', 'Crushed Cypress', 'Sunlit Orange Blossom'],
@@ -88,7 +88,7 @@ export const PRODUCTS = [
     vessel: '10 oz Matte Obsidian Glass (8.5 oz Fill) with Matte Black Lid',
     wax: 'Apricot, Coconut & American Soy Crème Wax + ZeoCarb-98™ Vapor Complex',
     wick: 'LX 18 Braided Cotton Wick',
-    description: 'Handcrafted exclusively in seasonal collaboration with The Blue Hydrangea boutique in Purcellville, VA. Captures the crisp scent of snow-laden Blue Ridge evergreens, resinous balsam fir, spiced clove bud, and smoky cedar embers.',
+    description: 'Handcrafted exclusively in seasonal collaboration with The Blue Hydrangea boutique in Purcellville, VA. Captures the crisp scent of snow-laden Blue Ridge evergreens, resinous balsam fir, spiced clove bud, and smoky cedar embers. Formulated with our ZeoCarb-98™ odor-killing complex to actively neutralize stale air and everyday odors as it burns.',
     notes: {
       top: ['Wild Juniper Berries', 'Fraser Pine', 'Spiced Clove Bud'],
       middle: ['Resinous Balsam Fir', 'Blue Ridge Evergreen', 'Warm Cypress'],
@@ -120,7 +120,7 @@ export const PRODUCTS = [
     vessel: '10 oz Matte Obsidian Glass (8.5 oz Fill) with Matte Black Lid',
     wax: 'Apricot, Coconut & American Soy Crème Wax + ZeoCarb-98™ Vapor Complex',
     wick: 'LX 18 Braided Cotton Wick',
-    description: 'The aromatic nostalgia of an outdoor pond hockey game followed by an open-fire tailgate. Aromatic red cedar boards, oiled leather glove patina, and crackling birchwood smoke softened by dark resinous musk.',
+    description: 'The aromatic nostalgia of an outdoor pond hockey game followed by an open-fire tailgate. Aromatic red cedar boards, oiled leather glove patina, and crackling birchwood smoke softened by dark resinous musk. Infused with our ZeoCarb-98™ odor-killing formula to break down stubborn smoke, pet, and gear odors at the molecular level.',
     notes: {
       top: ['Chilled Winter Air', 'Birchwood Smoke', 'Crushed Black Pepper'],
       middle: ['Atlas Cedarwood', 'Oiled Glove Leather', 'Wild Sage'],
@@ -147,7 +147,7 @@ export const PRODUCTS = [
     vessel: '10 oz Matte Obsidian Glass (8.5 oz Fill) with Matte Black Lid',
     wax: 'Apricot, Coconut & American Soy Crème Wax + ZeoCarb-98™ Vapor Complex',
     wick: 'LX 18 Braided Cotton Wick',
-    description: 'Engineered to wipe away mental fatigue and stale room air. A high-voltage surge of pure Tasmanian eucalyptus globulus, crushed garden spearmint, clary sage, and crisp mountain mineral salt.',
+    description: 'Engineered to wipe away mental fatigue and stale room air. A high-voltage surge of pure Tasmanian eucalyptus globulus, crushed garden spearmint, clary sage, and crisp mountain mineral salt. Powered by our ZeoCarb-98™ odor-killing formula to neutralize sweat, pet, and stale room odors on contact.',
     notes: {
       top: ['Crushed Spearmint', 'Icy Peppermint Leaf', 'Lemon Rind'],
       middle: ['Blue Gum Eucalyptus', 'Clary Sage', 'Tea Tree Leaves'],
@@ -177,7 +177,7 @@ export const PRODUCTS = [
     vessel: '10 oz Frosted Warm Ivory Glass (8.5 oz Fill) with Champagne-Gold Lid',
     wax: 'Apricot, Coconut & American Soy Crème Wax + ZeoCarb-98™ Vapor Complex',
     wick: 'LX 16 / LX 18 Braided Cotton Wick',
-    description: 'Poured in our signature Frosted Warm Ivory & Champagne-Gold Sanctuary vessel. A cozy, smoky winter sanctuary blend uniting warm spun cashmere and golden bergamot with dark smoked oud, Baltic amber, and creamy sandalwood.',
+    description: 'Poured in our signature Frosted Warm Ivory & Champagne-Gold Sanctuary vessel. A cozy, smoky winter sanctuary blend uniting warm spun cashmere and golden bergamot with dark smoked oud, Baltic amber, and creamy sandalwood. Infused with our ZeoCarb-98™ odor-killing formula to neutralize lingering cooking, pet, and stale air odors as it burns.',
     notes: {
       top: ['Golden Bergamot', 'Smoked Birch'],
       middle: ['Spun Cashmere Accord', 'Smoked Oud', 'Warm Amber'],
@@ -208,7 +208,7 @@ export const PRODUCTS = [
     vessel: '10 oz Frosted Warm Ivory Glass (8.5 oz Fill) with Champagne-Gold Lid',
     wax: 'Apricot, Coconut & American Soy Crème Wax + ZeoCarb-98™ Vapor Complex',
     wick: 'LX 16 / LX 18 Braided Cotton Wick',
-    description: 'Poured in our signature Frosted Warm Ivory & Champagne-Gold Sanctuary vessel. Soft, enveloping, and effortlessly serene—bright bergamot opens into warm spun cashmere, soft vanilla, and creamy sandalwood over sheer skin musk.',
+    description: 'Poured in our signature Frosted Warm Ivory & Champagne-Gold Sanctuary vessel. Soft, enveloping, and effortlessly serene—bright bergamot opens into warm spun cashmere, soft vanilla, and creamy sandalwood over sheer skin musk. Infused with our ZeoCarb-98™ odor-killing formula to eliminate everyday household odors rather than masking them.',
     notes: {
       top: ['Golden Bergamot', 'Powdered Vanilla'],
       middle: ['Spun Cashmere Accord', 'Soft Ylang', 'White Lavender'],
@@ -236,7 +236,7 @@ export const PRODUCTS = [
     vessel: '10 oz Frosted Warm Ivory Glass (8.5 oz Fill) with Champagne-Gold Lid',
     wax: 'Apricot, Coconut & American Soy Crème Wax + ZeoCarb-98™ Vapor Complex',
     wick: 'LX 16 / LX 18 Braided Cotton Wick',
-    description: 'Poured in our Frosted Warm Ivory & Champagne-Gold Sanctuary vessel. A sensual, intoxicating balance of crushed green cardamom and warm papyrus layered over creamy Australian sandalwood heart, cured Madagascar vanilla bean pods, and golden benzoin resin.',
+    description: 'Poured in our Frosted Warm Ivory & Champagne-Gold Sanctuary vessel. A sensual, intoxicating balance of crushed green cardamom and warm papyrus layered over creamy Australian sandalwood heart, cured Madagascar vanilla bean pods, and golden benzoin resin. Formulated with our ZeoCarb-98™ odor-killing complex to actively neutralize stale air and unwanted odors.',
     notes: {
       top: ['Crushed Green Cardamom', 'Toasted Violet Leaf', 'Warm Papyrus'],
       middle: ['Australian Sandalwood Heart', 'Madagascar Vanilla Pod', 'Orris Butter'],
@@ -264,7 +264,7 @@ export const PRODUCTS = [
     vessel: '10 oz Frosted Warm Ivory Glass (8.5 oz Fill) with Champagne-Gold Lid',
     wax: 'Apricot, Coconut & American Soy Crème Wax + ZeoCarb-98™ Vapor Complex',
     wick: 'LX 16 / LX 18 Braided Cotton Wick',
-    description: 'Poured in our Frosted Warm Ivory & Champagne-Gold Sanctuary vessel. A luminous, airy coastal-botanical composition pairing crystalline sea salt and ozonated mist with velvety night-blooming white orchid, wild freesia, and sun-bleached driftwood.',
+    description: 'Poured in our Frosted Warm Ivory & Champagne-Gold Sanctuary vessel. A luminous, airy coastal-botanical composition pairing crystalline sea salt and ozonated mist with velvety night-blooming white orchid, wild freesia, and sun-bleached driftwood. Infused with our ZeoCarb-98™ odor-killing formula to clear stale room air and leave a clean coastal finish.',
     notes: {
       top: ['Crystalline Sea Salt', 'Ozonated Coastal Mist', 'Petitgrain Leaf'],
       middle: ['Night-Blooming White Orchid', 'Wild Freesia', 'Neroli Blossom'],
